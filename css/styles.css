@@ -203,3 +203,39 @@ button {
         gap: 3rem
     }
 }
+
+.faq {
+    display:grid;
+    gap: 2rem;
+    width: 90%;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.faq h2{
+    margin: 0 0 1rem;
+    font-size: 1.75rem;
+}
+
+.fq summary{
+    padding: 1rem 0;
+    cursor:pointer;
+}
+
+.faq summary::marker{
+    color:var(--color-accent);
+}
+
+.faq details p{
+    margin: 0 0 1rem;
+    line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+    .faq{
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 3rem;
+    }
+}
