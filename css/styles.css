@@ -156,3 +156,50 @@ button {
         gap: 3rem;
     }
 }
+
+.services-content{
+    display:grid;
+    gap: 2rem;
+    width: 90%;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.services-content .etiqueta{
+    color:var(--color-accent);
+    font-size: 0.875rem;
+}
+
+.services-content h2{
+    margin: 0.75rem 0;
+    font-size: 1.75rem;
+    line-height: 1.2;
+} 
+
+.services-content p{
+    margin: 0;
+    line-height: 1.6;
+}
+
+.services-content ul{
+    display:grid;
+    gap: 1.5rem;
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.services-content li::marker{
+    color: var(--color-accent);
+}
+
+.services-content h3{
+    margin: 0 0 0.25rem;
+}
+
+@media (min-width: 768px) {
+    .services-content{
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem
+    }
+}
