@@ -14,9 +14,15 @@
 body {
     margin:0;
     background-color: var(--color-bg);
-    color: var(--color-text)
+    color: var(--color-text);
+    font-family:"Inter", Arial, sans-serif;
 }
 
 p{
     color: var(--color-muted)
+}
+
+input,
+button {
+    font-family: inherit;
 }
