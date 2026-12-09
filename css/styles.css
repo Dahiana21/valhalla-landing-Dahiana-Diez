@@ -106,3 +106,53 @@ button {
         font-size: 3.5rem;
     }
 }
+
+.about{
+    display: grid;
+    gap: 1.5rem;
+    width: 90%;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.about h2{
+    margin: 0.75rem 0;
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+
+.about p{
+    margin: 0 0 1.25rem;
+    line-height: 1.6;
+}
+
+.about .etiqueta {
+    color: var(--color-accent);
+    font-size: 0.875rem;
+}
+
+.about a{
+    display:inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    background-color: var(--color-accent);
+    color:var(--color-on-accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.about img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+}
+
+@media(min-width: 768px){
+    .about{
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 3rem;
+    }
+}
